@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    {{ bootstrapLib(theme = bslib::bs_theme(primary = "black")) }}
+    {{ headContent() }}
+    <title>Rnaught Web</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <script src="script.js"></script>
+  </head>
+  <body class="d-flex flex-column h-100">
+    <noscript>
+      <strong>This application requires JavaScript.</strong>
+    </noscript>
+    {{ htmlTemplate("templates/navbar.html") }}
+    {{ htmlTemplate("templates/tabs.html") }}
+    {{ htmlTemplate("templates/content.html") }}
+    {{ htmlTemplate("templates/footer.html") }}
+  </body>
+</html>
